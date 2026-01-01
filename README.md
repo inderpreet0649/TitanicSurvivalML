@@ -128,8 +128,8 @@ Class labels are interpreted as:
 
 **Inderpreet Kaur**  
 Aspiring Machine Learning Engineer | Data Science Enthusiast 
-📧 Email: inderpreet@email.com  
-🔗 LinkedIn: <your-link-here>
+📧 Email: inderpreetkaur0649@gmail.com
+🔗 LinkedIn:https://www.linkedin.com/in/inderpreet-kaur-613b1437b/
 
 ---
 
