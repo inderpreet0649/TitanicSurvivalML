@@ -127,8 +127,8 @@ Class labels are interpreted as:
 ## 👩‍💻 Author
 
 **Inderpreet Kaur**  
-Aspiring Machine Learning Engineer | Data Science Enthusiast 
-📧 Email: inderpreetkaur0649@gmail.com
+Aspiring Machine Learning Engineer | Data Science Enthusiast     
+📧 Email: inderpreetkaur0649@gmail.com    
 🔗 LinkedIn:https://www.linkedin.com/in/inderpreet-kaur-613b1437b/
 
 ---
