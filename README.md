@@ -8,9 +8,9 @@ This project focuses on predicting passenger survival on the Titanic dataset usi
 
 ```
 Data/
- └── titanic.csv
-Titanic Project.ipynb
-README.md
+ └── titanic.csv  
+README.md   
+Titanic Project.ipynb  
 ```
 
 ---
